@@ -33,18 +33,18 @@ def ask_question(question, number, total):
     print(f"\nQuestion {number}/{total} - {question['category']}")
     print(question["question"])
 
-    # Shuffle the answer choices so the right answer isn't always in the same slot
+    # Shuffle the answer choices so the right answer is not always in the same slot
     option_map = get_shuffled_options(question["options"])
     for letter, text in option_map.items():
         print(f"  {letter}) {text}")
 
     used_hint = False
 
-    # Loop until the user enters a valid answer (A, B, C, or D)
+    # Loops until the user enters an answer (A, B, C, or D)
     while True:
         choice = input("Answer (A/B/C/D) or H for a hint: ").strip().upper()
 
-        # Reveal the hint once per question and continue waiting for an answer
+        # Reveal the hint once per question and wait for an answer
         if choice == "H":
             if not used_hint:
                 print(f"Hint: {question['hint']} (this question is now worth 1 point)")
@@ -53,7 +53,7 @@ def ask_question(question, number, total):
                 print("You've already used the hint for this question.")
             continue
 
-        # Check the chosen letter against the correct answer
+        # Here its checking the chosen letter against the correct answer
         if choice in option_map:
             selected_answer = option_map[choice]
             is_correct, points = check_answer(question, selected_answer, used_hint)
@@ -94,7 +94,7 @@ def play_round(questions):
     total = len(quiz_questions)
     max_score = total * POINTS_NO_HINT
 
-    # Ask each question in turn and track the player's score
+    # Ask each question in turn and track the players score
     number = 1
     for question in quiz_questions:
         is_correct, points = ask_question(question, number, total)
@@ -116,10 +116,10 @@ def play_round(questions):
     print("Score saved.")
 
 
+    # Showing the main menu unless the user chooses to quit
 def run_quiz(questions):
     print("\nWelcome to the Marvel Quiz")
 
-    # Keep showing the main menu until the user chooses to quit
     while True:
         print("\nMain Menu")
         print("  1. Play Quiz")
