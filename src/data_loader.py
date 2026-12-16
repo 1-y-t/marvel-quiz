@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-# The path to resources/questions.json from the project root folder, so the app still finds the file no matter which folder I run it from.
+# SEtting the path to resources/questions.json from the project root folder, so the app still finds the file no matter which folder I run it from.
 PROJECT_ROOT = Path(__file__).parent.parent
 DEFAULT_QUESTIONS_PATH = PROJECT_ROOT / "resources" / "questions.json"
 
@@ -19,7 +19,7 @@ def load_questions(file_path=DEFAULT_QUESTIONS_PATH):
         raise FileNotFoundError(f"Question file not found: {path}")
 
 
-    # Opening the JSON file and catching any formatting errors
+    # Opening the JSON file and also catching any formatting errors
     try:
         with open(path, "r", encoding="utf-8") as file:
             questions = json.load(file)

@@ -7,10 +7,31 @@
 
 # How to play?
 
+**Getting the files**
+Getting the program ready to run locally.
+1. Click the green **Code** button and select **Download Zip**.
+2. Extract the ZIP folder to your computer.
+(Alternatively, you can clone the repository with Git)
+
+**Starting the program using Terminal/PowerShell**
+To start the program please following these steps.
+1. Open a terminal inside the main project folder (the folder containing `main.py`).
+2. Run: **python main.py**
+![Starting Program gif](screenshots/starting%20program.gif)
+
+
+**Running the unittest**
+From the main project folder in a terminal (or the VS Code terminal panel), run: **python -m unittest discover -s tests -v**
+
 ---
 
 # Requirements
+- **Python Version Tested & Used:** 3.13.7
 
 ---
 
 # About the app
+
+**Current Limitations & Future Improvements**
+- **The User Interface (UI)** Currently the program runs on terminal which does not look very polished or user friendly. A possible update could be to use Streamlit for the GUI.
+- **Replayability** I currently have only hardcoded 10 questions so far, with only two categories. Adding more questions and categories or even difficulty levels (Easy/Medium/Hard) would make it more replayable.

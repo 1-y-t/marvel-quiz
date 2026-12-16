@@ -2,8 +2,9 @@ from src.cli import run_quiz
 from src.data_loader import load_questions
 
 
+ # Loads the questions first and shows an error if the file has problems
 def main():
-    # Load the questions first and show an error if the file has a problem
+   
     try:
         questions = load_questions()
         run_quiz(questions)

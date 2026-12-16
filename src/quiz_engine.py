@@ -6,7 +6,6 @@ POINTS_WITH_HINT = 1
 
 
 def prepare_questions(questions, category):
-    # Copy all questions or just the chosen category
     if category == "All Categories":
         selected = list(questions)
     else:
@@ -15,7 +14,7 @@ def prepare_questions(questions, category):
             if q["category"] == category:
                 selected.append(q)
 
-    # Randomise the question order for each round
+    # Random question order for each round
     random.shuffle(selected)
     return selected
 
@@ -33,7 +32,7 @@ def get_shuffled_options(options):
 
 
 def check_answer(question, selected_answer, used_hint):
-    #1 point given if a hint was used, 2 points if without a hint
+    # 1 point given to player if a hint was used, 2 points if without a hint
     if selected_answer == question["answer"]:
         if used_hint:
             points = POINTS_WITH_HINT
