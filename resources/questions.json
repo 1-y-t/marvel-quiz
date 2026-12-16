@@ -1,0 +1,72 @@
+[
+    {
+        "category": "Powers & Abilities",
+        "question": "Which hero has the ability to conjure spells and open portals using a sling ring?",
+        "options": ["Doctor Strange", "Scarlet Witch", "Loki", "Hawkeye"],
+        "answer": "Doctor Strange",
+        "hint": "Trained as Kamar-taj and is a master of the mystic arts."
+    },
+    {
+        "category": "Powers & Abilities",
+        "question": "Which hero can shrink to the size of an insect or grow to a giant using Pym Particles?",
+        "options": ["Ant-Man", "Captain America", "Star-Lord", "Winter Soldier"],
+        "answer": "Ant-Man",
+        "hint": "His real name is Scott Lang."
+    },
+    {
+        "category": "Powers & Abilities",
+        "question": "Which hero can stick to walls and sense danger?",
+        "options": ["Spider-Man", "Iron Man", "Thor", "Drax"],
+        "answer": "Spider-Man",
+        "hint": "He swings through New York City using his web shooters."
+    },
+    {
+        "category": "Powers & Abilities",
+        "question": "Which hero transforms into a green giant whenever he loses control of his anger?",
+        "options": ["Hulk", "Vision", "War Machine", "Loki"],
+        "answer": "Hulk",
+        "hint": "He was exposed to a massive dose of gamma radiation."
+    },
+    {
+        "category": "Powers & Abilities",
+        "question": "Which hero can summon lightning and control storms?",
+        "options": ["Thor", "Doctor Strange", "Black Panther", "Rocket"],
+        "answer": "Thor",
+        "hint": "He is known as the God of Thunder from Asgard."
+    },
+    {
+        "category": "Origins & Identities",
+        "question": "Which billionaire tech genius runs Stark Industries?",
+        "options": ["Iron Man", "Spider-Man", "Hawkeye", "Ant-Man"],
+        "answer": "Iron Man",
+        "hint": "His real name is Tony Stark."
+    },
+    {
+        "category": "Origins & Identities",
+        "question": "Which hero was originally a skinny young man but changed after receiving the Super Soldier Serum in World War II?",
+        "options": ["Captain America", "Thor", "Bruce Banner", "Star-Lord"],
+        "answer": "Captain America",
+        "hint": "His love interest was Peggy Carter and he hated bullies."
+    },
+    {
+        "category": "Origins & Identities",
+        "question": "What is the real name of the Wakandan king who becomes the Black Panther?",
+        "options": ["T'Challa", "M'Baku", "N'Jadaka", "Okoye"],
+        "answer": "T'Challa",
+        "hint": "Son of King T'Chaka."
+    },
+    {
+        "category": "Origins & Identities",
+        "question": "Before becoming a Master of the Mystic Arts, what was Stephen Strange's profession?",
+        "options": ["Neurosurgeon", "Physicist", "Pilot", "Lawyer"],
+        "answer": "Neurosurgeon",
+        "hint": "A car crash severely damaged the nerves inhis hands, ending his medical career."
+    },
+    {
+        "category": "Origins & Identities",
+        "question": "What is the real name of the Avenger known as the Black Widow?",
+        "options": ["Natasha Romanoff", "Wanda Maximoff", "Carol Danvers", "Maria Hill"],
+        "answer": "Natasha Romanoff",
+        "hint": "She was trained in the Red Room"
+    }
+]
